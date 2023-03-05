@@ -8,6 +8,11 @@ Codename:       bullseye
 
 $ conda --version
 conda 23.1.0
+
+$ conda create -n pytorch150 python=3.9.16 anaconda
+...
+
+$ conda activate pytorch150
 ```
 
 # pytorch_v1.5.0の適用
