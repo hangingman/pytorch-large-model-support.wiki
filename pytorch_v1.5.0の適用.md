@@ -2,7 +2,6 @@
 
 ```shell
 $ git clone https://github.com/<xxx>/pytorch-large-model-support.git
-$ cd ../
 
 $ git clone https://github.com/pytorch/pytorch
 $ cd pytorch
