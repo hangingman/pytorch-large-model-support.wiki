@@ -29,9 +29,13 @@ Applying: PyTorch Large Model Support for PyTorch 1.5.0
 
 ```
 $ conda install numpy ninja pyyaml mkl mkl-include setuptools cmake cffi typing
+$ conda install -c pytorch magma-cuda101
+```
 
+- conda install -c "condaのchannel(リポジトリみたいなもの)"
+- cudaは10系を使う
+
+```
 $ git submodule sync
 $ git submodule update --init --recursive
-
-
 ```
