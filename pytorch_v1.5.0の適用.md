@@ -16,4 +16,5 @@ $ git clone https://github.com/pytorch/pytorch
 $ cd pytorch
 $ git checkout -b v1.5.0 refs/tags/v1.5.0
 $ git am ../pytorch-large-model-support/patches/pytorch_v1.5.0_large_model_support.patch
+Applying: PyTorch Large Model Support for PyTorch 1.5.0
 ```
