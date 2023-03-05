@@ -9,6 +9,7 @@ Codename:       bullseye
 
 # pytorch_v1.5.0の適用
 
+## パッチの適用
 ```shell
 $ git clone https://github.com/<xxx>/pytorch-large-model-support.git
 
@@ -17,4 +18,13 @@ $ cd pytorch
 $ git checkout -b v1.5.0 refs/tags/v1.5.0
 $ git am ../pytorch-large-model-support/patches/pytorch_v1.5.0_large_model_support.patch
 Applying: PyTorch Large Model Support for PyTorch 1.5.0
+```
+
+## ビルド
+
+- https://github.com/pytorch/pytorch/tree/v1.5.0#from-source
+
+```
+git submodule sync
+git submodule update --init --recursive
 ```
