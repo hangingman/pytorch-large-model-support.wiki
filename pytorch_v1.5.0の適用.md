@@ -1,10 +1,13 @@
 ```
-lsb_release -a
+$ lsb_release -a
 No LSB modules are available.
 Distributor ID: Debian
 Description:    Debian GNU/Linux 11 (bullseye)
 Release:        11
 Codename:       bullseye
+
+$ conda --version
+conda 23.1.0
 ```
 
 # pytorch_v1.5.0の適用
@@ -25,6 +28,10 @@ Applying: PyTorch Large Model Support for PyTorch 1.5.0
 - https://github.com/pytorch/pytorch/tree/v1.5.0#from-source
 
 ```
-git submodule sync
-git submodule update --init --recursive
+$ conda install numpy ninja pyyaml mkl mkl-include setuptools cmake cffi typing
+
+$ git submodule sync
+$ git submodule update --init --recursive
+
+
 ```
