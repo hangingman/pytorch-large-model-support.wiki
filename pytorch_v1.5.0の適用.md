@@ -1,3 +1,12 @@
+```
+lsb_release -a
+No LSB modules are available.
+Distributor ID: Debian
+Description:    Debian GNU/Linux 11 (bullseye)
+Release:        11
+Codename:       bullseye
+```
+
 # pytorch_v1.5.0の適用
 
 ```shell
